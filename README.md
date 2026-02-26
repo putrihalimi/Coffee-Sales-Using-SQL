@@ -1,5 +1,5 @@
 # Coffee-Sales-Using-SQL
-Analisis data menggunakan PostgreSQL atau melalui DBeaver
+Analisis data menggunakan PostgreSQL atau melalui DBeaver dan SQLite
 
 Baik 👍 karena isinya berbeda, berarti kita buat **2 README terpisah** sesuai dengan masing-masing project dari:
 
@@ -150,8 +150,7 @@ Coffee Shop Sales Dataset – Kaggle
 
 ## 🛠 Tools
 
-* PostgreSQL
-* DBeaver
+* SQLite
 
 ---
 
